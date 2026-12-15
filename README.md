@@ -126,12 +126,12 @@ python test_schema.py
 
 The project includes four automated tests:
 
-| Test Case                       | Expected Behaviour |
-                              
-| Valid student data              | Accepted |
-| Invalid experience data type    | Rejected |
-| Additional unexpected field     | Rejected |
-| Negative experience value       | Rejected |
+| Test Case | Expected Behaviour |
+|---|---|
+| Valid student data | Accepted |
+| Invalid experience data type | Rejected |
+| Additional unexpected field | Rejected |
+| Negative experience value | Rejected |
 
 The tests use Python's built-in `unittest` framework and Pydantic's `ValidationError` to verify schema enforcement.
 
