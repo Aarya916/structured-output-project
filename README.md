@@ -116,15 +116,26 @@ If validation continues to fail, the application stops and displays an error.
 }
 ```
 
-## 9. Running Schema Tests
+## 9. Running Automated Tests
 
-Execute:
+Run the following command:
 
 ```bash
 python test_schema.py
 ```
 
-The tests cover valid data, incorrect data types, and rejection of additional fields.
+The project includes four automated tests:
+
+| Test Case                       | Expected Behaviour |
+                              
+| Valid student data              | Accepted |
+| Invalid experience data type    | Rejected |
+| Additional unexpected field     | Rejected |
+| Negative experience value       | Rejected |
+
+The tests use Python's built-in `unittest` framework and Pydantic's `ValidationError` to verify schema enforcement.
+
+**Latest test result:** 4 tests passed successfully.
 
 ## 10. Security Note
 
